@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.plyo-dev/plyo-mcp",
+  "description": "Save, publish, restore and back up AI-built projects on Plyo — versions, one-click publishing, build-error fixes and database snapshots for people who build with AI.",
+  "repository": {
+    "url": "https://github.com/plyo-dev/plyo-mcp",
+    "source": "github"
+  },
+  "version": "0.4.2",
+  "packages": [
+    {
+      "registry_type": "npm",
+      "registry_base_url": "https://registry.npmjs.org",
+      "identifier": "plyo-mcp",
+      "version": "0.4.2",
+      "transport": { "type": "stdio" },
+      "environment_variables": [
+        {
+          "name": "PLYO_TOKEN",
+          "description": "Plyo AI key (create in the dashboard: Settings → AI keys)",
+          "is_required": true,
+          "is_secret": true
+        }
+      ]
+    }
+  ]
+}
