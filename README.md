@@ -1,5 +1,7 @@
 # plyo-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-plyo-dev-plyo-mcp-8366fa20/badge.svg)](https://www.tensorblock.co/mcp/servers/github-plyo-dev-plyo-mcp-8366fa20)
+
 MCP server for [Plyo](https://plyo.dev) — the home for AI-built projects. Every version saved, one click to undo, one click to publish, plus a security check before going live, visitor stats, health monitoring and database backups. Built for people who build with AI and don't code; this server is how their AI does the technical part.
 
 ## Setup
